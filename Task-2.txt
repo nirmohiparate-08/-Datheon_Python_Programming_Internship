@@ -1,0 +1,9 @@
+. Stock Portfolio Performance Tracker
+
+Aim: To develop a Python utility that evaluates the performance of stock holdings and stores the results in a CSV file.
+
+Theory: A portfolio is a collection of investments held by a person. Its performance is measured by comparing the invested capital (the amount paid) with the current market value (what the holdings are worth now). The difference is an unrealised gain or loss, because the shares have not yet been sold. Expressing it as a percentage allows holdings of different sizes to be compared.
+
+The program stores holdings in a nested dictionary, where each stock symbol is a key linked to its quantity and buy price. If a stock is bought more than once, a weighted average price is calculated. File handling is used to read company data and to save results, and the csv module handles the comma-separated format. Exception handling (try/except) prevents invalid input or network failure from stopping the program.
+
+Algorithm: Load the stock list, accept holdings, obtain current prices, calculate gain or loss, display the summary and append it to the CSV file.

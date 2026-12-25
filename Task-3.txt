@@ -1,0 +1,13 @@
+
+
+Aim: To develop a Python utility that automatically sorts the files in a folder into category folders.
+
+File handling and automation: Organising files by hand is slow and error-prone, so a script can apply the same rule to every file. The rule here is the file extension, the part after the last dot, which usually indicates the file type.
+
+Modules used:
+
+os lists files (scandir), builds paths and creates folders.
+shutil moves files.
+logging records each move or error with the date and time.
+
+Algorithm: Take the folder path, scan the files, match each extension in a dictionary, show the plan, confirm, create folders, move the files, then print a summary.

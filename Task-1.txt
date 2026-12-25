@@ -1,0 +1,9 @@
+Hangman Word Guessing Game
+
+Aim: To develop a console-based word guessing game in Python that demonstrates string manipulation, control flow and modular programming.
+
+Theory: Hangman is a game in which a player tries to identify a hidden word by suggesting one letter at a time. The program keeps track of the game's state, which consists of the secret word, the letters already guessed and the number of wrong attempts. Each guess changes this state, and the game ends when the word is complete or six mistakes have been made.
+
+The secret word is chosen with random.choice(), which gives pseudo-random selection from a list. Guessed letters are stored in a set, an unordered collection of unique elements, which allows fast membership checking. A while loop repeats the turns, and conditional statements validate the input and judge each guess. The program is divided into functions, each with one responsibility, which makes it easier to read and test.
+
+Algorithm: Load the words, pick one, display the masked word, accept a letter, validate it, update the state, repeat until win or loss, then show the result.
